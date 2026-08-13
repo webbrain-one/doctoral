@@ -32,6 +32,8 @@ class Content {
   set archived (val) { this._original.archived = val }
   get todos () { return this._original.todos ||[] }
   set todos (val) { this._original.todos = val }
+  get dragOver () { return this._dragOver || false }
+  set dragOver (val) { this._dragOver = val }
 
   update (data) {
     this._original = data
